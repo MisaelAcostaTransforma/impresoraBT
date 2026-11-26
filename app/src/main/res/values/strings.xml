@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">ImpresoraBT</string>
+    <string name="action_settings">Configuración</string>
+    <string name="settings_title">Configuración de impresora</string>
+
+    <!-- Conexión -->
+    <string name="section_connection">Conexión</string>
+    <string name="refresh">Actualizar</string>
+    <string name="connect">Conectar</string>
+    <string name="disconnect">Desconectar</string>
+    <string name="state_disconnected">Desconectado</string>
+    <string name="state_connecting">Conectando…</string>
+    <string name="state_connected">Conectado</string>
+    <string name="state_printing">Enviando…</string>
+    <string name="no_devices">Sin dispositivos emparejados. Empareja la impresora (o la PC) en los ajustes de Bluetooth.</string>
+    <string name="bt_disabled">Bluetooth apagado</string>
+    <string name="permission_denied">Sin permiso de Bluetooth la app no puede listar ni conectar dispositivos.</string>
+    <string name="paper_info">Papel: %1$s · %2$d columnas · %3$d px</string>
+
+    <!-- Texto -->
+    <string name="section_text">Texto y formato</string>
+    <string name="hint_text">Texto a imprimir</string>
+    <string name="default_text">Hola impresora!\nLinea 2</string>
+    <string name="align_left">Izq.</string>
+    <string name="align_center">Centro</string>
+    <string name="align_right">Der.</string>
+    <string name="bold">Negrita</string>
+    <string name="underline">Subrayado</string>
+    <string name="double_size">Doble</string>
+    <string name="print_text">Imprimir texto</string>
+    <string name="print_sample">Ticket de prueba</string>
+    <string name="feed_cut">Avanzar + cortar</string>
+
+    <!-- Imagen -->
+    <string name="section_image">Imagen raster (GS v 0)</string>
+    <string name="pick_image">Elegir imagen</string>
+    <string name="print_image">Imprimir imagen</string>
+    <string name="image_preview">Vista previa en 1 bit</string>
+
+    <!-- Hex -->
+    <string name="section_hex">Comando hex libre</string>
+    <string name="hint_hex">Ej. 1B 40 48 6F 6C 61 0A</string>
+    <string name="send_hex">Enviar bytes</string>
+
+    <!-- Log -->
+    <string name="section_log">Log</string>
+    <string name="clear">Limpiar</string>
+
+    <!-- Settings -->
+    <string name="paper_width">Ancho de papel</string>
+    <string name="paper_58">58 mm (384 px, 32 col.)</string>
+    <string name="paper_80">80 mm (576 px, 48 col.)</string>
+    <string name="charset">Charset (Java)</string>
+    <string name="code_page">Página de códigos (ESC t n)</string>
+    <string name="chunk_size">Tamaño de bloque (bytes)</string>
+    <string name="chunk_delay">Pausa entre bloques (ms)</string>
+    <string name="feed_before_cut">Líneas a avanzar antes de cortar</string>
+    <string name="auto_cut">Cortar automáticamente al final del ticket</string>
+    <string name="connect_timeout">Timeout de conexión (ms)</string>
+    <string name="save">Guardar</string>
+    <string name="restore_defaults">Valores por defecto</string>
+    <string name="saved">Configuración guardada</string>
+</resources>
